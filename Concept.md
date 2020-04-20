@@ -11,3 +11,26 @@ Had a rough time coming up with a good idea. I don't know why. Maybe it feels to
 ~* Want to use the OpenWeather API for additional hints about wether you can game or when you should get out and enjoy the weather~
 ~* Maybe graph for additional realtime data from Steam~
 ~* Maybe Google Calendar for actually checking if your schedule is full or not?~
+
+## Final concept
+
+## Data lifecycle
+### Server responsibility
+### Database responsibility
+### Caching?
+
+### Features
+**Artist**
+* Host show
+* Add show 
+* Configure show
+  - Configure ticket price
+  - Configure room size?
+
+### Data - what makes it realtime? 
+### Video and audio stream with WebRTC
+### Shows list live updates
+### Chatting during show
+### Ticket system?
+
+
