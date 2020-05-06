@@ -28,13 +28,6 @@ Had a rough time coming up with a good idea. I don't know why. Maybe it feels to
 ~* Maybe graph for additional realtime data from Steam~
 ~* Maybe Google Calendar for actually checking if your schedule is full or not?~
 
-## Final concept
-
-## Data lifecycle
-### Server responsibility
-### Database responsibility
-### Caching?
-
 ### Features
 **Artist**
 * Host show
@@ -42,11 +35,5 @@ Had a rough time coming up with a good idea. I don't know why. Maybe it feels to
 * Configure show
   - Configure ticket price
   - Configure room size?
-
-### Data - what makes it realtime? 
-### Video and audio stream with WebRTC
-### Shows list live updates
-### Chatting during show
-### Ticket system?
 
 
